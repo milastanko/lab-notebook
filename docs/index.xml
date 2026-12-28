@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Mila&#39;s blog</title>
+<link>https://github.com/milastanko/lab-notebook.git/</link>
+<atom:link href="https://github.com/milastanko/lab-notebook.git/index.xml" rel="self" type="application/rss+xml"/>
+<description>A personal blog documenting my research and projects</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 28 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Introduction to Tank to Tide</title>
+  <dc:creator>Mila Stanko</dc:creator>
+  <link>https://github.com/milastanko/lab-notebook.git/posts/introduction/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="project-overview" class="level2">
+<h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
+<p>Tank to Tide is a research project focused on connecting laboratory oyster experiments with real-world environmental conditions.</p>
+<p>The project aims to connect data from SHORE, which monitors laboratory experiments, and Acantha, which provides environmental information for shellfish growers.</p>
+</section>
+<section id="project-goals" class="level2">
+<h2 class="anchored" data-anchor-id="project-goals">Project Goals</h2>
+<p>The main goals are to: - Connect laboratory and field data. - Compare environmental conditions. - Develop a forecast-based alert system for growers.</p>
+</section>
+<section id="next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="next-steps">Next Steps</h2>
+<p>My next steps are to learn more about SHORE and Acantha and explore the available data.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>research</category>
+  <category>introduction</category>
+  <guid>https://github.com/milastanko/lab-notebook.git/posts/introduction/</guid>
+  <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

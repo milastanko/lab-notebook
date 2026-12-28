@@ -1,7 +1,0 @@
-[1,"==> quarto preview --render all --no-watch-inputs --no-browse\n\n"]
-[1,"Rendering:\n"]
-[1,"\r[1/4] about.qmd\n"]
-[1,"\r[2/4] index.qmd\n"]
-[1,"\r[3/4] posts\\post-with-code\\index.qmd\n"]
-[1,"Error in loadNamespace(x) : there is no package called 'rmarkdown'\r\nCalls: loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart\r\nExecution halted\r\n"]
-[1,"R installation:\n  Version: 4.6.2\n  Path: C:/PROGRA~1/R/R-46~1.2\n  LibPaths:\n    - C:/Users/mstan/AppData/Local/R/win-library/4.6\n    - C:/Program Files/R/R-4.6.2/library\n  knitr: (None)\n  rmarkdown: (None)\n\nThe knitr package is not available in this R installation.\nInstall with install.packages(\"knitr\")\n\nThe rmarkdown package is not available in this R installation.\nInstall with install.packages(\"rmarkdown\")\n\nWARN: Error encountered when rendering files\n"]
