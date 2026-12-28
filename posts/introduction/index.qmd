@@ -19,8 +19,11 @@ information for shellfish growers.
 ## Project Goals
 
 The main goals are to:
+
 - Connect laboratory and field data.
+
 - Compare environmental conditions.
+
 - Develop a forecast-based alert system for growers.
 
 ## Next Steps

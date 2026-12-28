@@ -28,7 +28,12 @@
 </section>
 <section id="project-goals" class="level2">
 <h2 class="anchored" data-anchor-id="project-goals">Project Goals</h2>
-<p>The main goals are to: - Connect laboratory and field data. - Compare environmental conditions. - Develop a forecast-based alert system for growers.</p>
+<p>The main goals are to:</p>
+<ul>
+<li><p>Connect laboratory and field data.</p></li>
+<li><p>Compare environmental conditions.</p></li>
+<li><p>Develop a forecast-based alert system for growers.</p></li>
+</ul>
 </section>
 <section id="next-steps" class="level2">
 <h2 class="anchored" data-anchor-id="next-steps">Next Steps</h2>
